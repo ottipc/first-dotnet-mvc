@@ -1,0 +1,14 @@
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/bin/Debug/net8.0/HalloMVC
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/bin/Debug/net8.0/HalloMVC.deps.json
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/bin/Debug/net8.0/HalloMVC.runtimeconfig.json
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/bin/Debug/net8.0/HalloMVC.dll
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/bin/Debug/net8.0/HalloMVC.pdb
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/obj/Debug/net8.0/HalloMVC.GeneratedMSBuildEditorConfig.editorconfig
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/obj/Debug/net8.0/HalloMVC.AssemblyInfoInputs.cache
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/obj/Debug/net8.0/HalloMVC.AssemblyInfo.cs
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/obj/Debug/net8.0/HalloMVC.csproj.CoreCompileInputs.cache
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/obj/Debug/net8.0/HalloMVC.dll
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/obj/Debug/net8.0/refint/HalloMVC.dll
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/obj/Debug/net8.0/HalloMVC.pdb
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/obj/Debug/net8.0/HalloMVC.genruntimeconfig.cache
+/home/codi/Entwicklung/CSharpWorkspace/HalloMVC/obj/Debug/net8.0/ref/HalloMVC.dll
